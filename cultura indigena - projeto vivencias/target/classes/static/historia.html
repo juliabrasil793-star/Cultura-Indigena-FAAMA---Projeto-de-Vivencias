@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A História dos Povos Indígenas — Para Contar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="historia">
+  <header>
+    <h1>📖 A História dos Povos Indígenas</h1>
+    <p class="subtitulo">Uma narrativa carinhosa para os pais contarem às crianças 🌿</p>
+  </header>
+
+  <main>
+    <article class="texto-historia">
+    
+        <section>
+        <h2>Como contar essa história com as crianças</h2>
+        <ul>
+          <li>Leia devagar, use vozes diferentes para personagens e faça pausas para perguntas.</li>
+          <li>Mostre imagens (como as desse site) e peça que a criança desenhe as cenas que gostou.</li>
+        </ul>
+      </section>
+
+      
+        <section>
+        <h2>Música ambiente</h2>
+        <p>Você pode tocar a música enquanto lê a história usando o botão abaixo:</p>
+        <button id="toggleMusic" class="audio-control">🎵 Tocar / Pausar música</button>
+      </section>
+
+    
+      <section>
+        <h2>Era uma vez…</h2>
+        <p>Há muito tempo, antes de existirem cidades e estradas, muitas famílias viviam em aldeias perto da floresta, dos rios e do mar. Cada aldeia tinha seu jeito de viver — suas músicas, suas festas e seus alimentos. As pessoas cuidavam da terra e dos animais e sabiam ouvir o vento, as plantas e os pássaros.</p>
+
+        <figure>
+          <img src="https://i.ytimg.com/vi/jYhayhMqMeI/maxresdefault.jpg" alt="Ilustração de floresta" />
+          <figcaption>Floresta e natureza: casa de muitos povos indígenas.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>As casas — as ocas</h2>
+        <p>As casas eram chamadas de ocas (ou ocas maiores, dependendo do lugar). Elas eram feitas com materiais da própria natureza: madeira, folhas e cipós. Dentro da oca, a família se reunia para cozinhar, contar histórias e fazer festas. Crianças aprendiam desde cedo a cuidar da natureza.</p>
+
+        <figure>
+          <img src="https://images.tcdn.com.br/img/img_prod/362420/indio_painel_oca_56_5x51_0cm_2964_1_20170831100345.jpg" alt="Ilustração de uma oca" />
+          <figcaption>As ocas — lugares de conversa, festa e descanso.</figcaption>
+        </figure>
+      </section>
+      
+      <section>
+        <h2>Comidas e sabores</h2>
+        <p>Entre os alimentos, a mandioca (aipim) e o milho eram muito importantes. A mandioca podia se transformar em farinha, tapioca e vários pratos gostosos. As famílias dividiam a comida e celebravam com danças e cantos.</p>
+
+        <figure>
+          <img src="https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2024/01/03/1559869488-fotos-site-novo-6.jpg" alt="Milho ilustração" />
+          <figcaption>Milho e mandioca fazem parte das comidas tradicionais.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Os animais e a floresta</h2>
+        <p>Os povos indígenas conheciam os animais e as plantas. Sabiam onde encontrar frutas, como cuidar dos peixes e como ajudar a floresta a crescer. Os tucanos, macacos e capivaras são alguns amigos que aparecem nas histórias da aldeia.</p>
+
+        <figure>
+          <img src="https://static.vecteezy.com/system/resources/previews/018/813/106/original/animals-in-the-amazon-forest-illustration-eps10-editable-vector.jpg" alt="Tucanos ilustração" />
+          <figcaption>Os animais sempre aparecem nas histórias e canções.</figcaption>
+        </figure>
+      </section>
+      
+      <section>
+        <h2>História para contar (texto para os pais)</h2>
+        <p><em>— Sentem-se, que eu vou contar uma história…</em></p>
+        <p>Era dia de festa na aldeia. As crianças acordaram cedo e, juntas, foram buscar flores e penas para enfeitar as ocas. O vento soprava com um cheiro de terra molhada. As avós e os avôs colocaram os colares coloridos e começaram a tocar um tambor lento. Todos cantavam histórias antigas de como os rios apareceram e de como os animais aconchegaram as primeiras famílias.</p>
+
+        <p>Uma menina chamada Iara (ou outro nome que sua criança goste) questionou: “Como a floresta sabe quando é hora de cantar?” O avô sorriu e disse: “A floresta fala com quem escuta. Ela conta segredos pelo som das folhas.” Iara fechou os olhos e ouviu. Ela aprendeu que a floresta tem memória e que cada árvore guarda lembranças que ajudam as pessoas a viverem bem.</p>
+
+        <p>Depois da festa, as crianças correram até o rio para brincar. Aprenderam a pescar com redes e a dividir o peixe com todos. Voltaram para casa felizes, sabendo que cuidar da floresta era também cuidar de si mesmos e dos seus amigos.</p>
+
+        <p>No final do dia, Iara colocou uma folha no seu caderno e desenhou a festa. E assim, noite após noite, as histórias eram passadas — para que ninguém esquecesse de cuidar da terra, dos rios e de uns dos outros.</p>
+      </section>
+      <!-- Outras seções da história aqui... -->
+
+    </article>
+
+    <div class="botao">
+      <a href="index.html" class="animado">⬅ Voltar para o Site</a>
+      <a href="atividades.html" class="animado secundaria">🧩 Ir para Atividades</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Conte histórias com carinho | Projeto Educativo FAAMA — Cultura Indígena</p>
+  </footer>
+
+  <!-- Player invisível do YouTube -->
+  <div id="yt-player" style="display:none;"></div>
+
+  <!-- API do YouTube -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+  <script>
+    let player;
+    function onYouTubeIframeAPIReady() {
+      player = new YT.Player('yt-player', {
+        height: '0',
+        width: '0',
+        videoId: 'QRcKkG70DjM', // Vídeo que você quer tocar
+        playerVars: { 
+          autoplay: 0, 
+          controls: 0,
+          loop: 1,
+          playlist: 'QRcKkG70DjM' // para repetir
+        }
+      });
+    }
+
+    const btn = document.getElementById('toggleMusic');
+    btn.addEventListener('click', () => {
+      if (player && player.getPlayerState) {
+        const state = player.getPlayerState();
+        // 1 = tocando, 2 = pausado
+        if(state === YT.PlayerState.PLAYING) {
+          player.pauseVideo();
+          btn.textContent = '🎵 Tocar música';
+        } else {
+          player.playVideo();
+          btn.textContent = '⏸ Pausar música';
+        }
+      }
+    });
+  </script>
+</body>
+</html>

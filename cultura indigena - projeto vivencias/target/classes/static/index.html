@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cultura Indígena - Aprender Brincando</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="inicio">
+  <header>
+    <h1>🌿 Cultura Indígena — Aprender Brincando 🌿 </h1>
+    <p class="subtitulo">Vamos descobrir tradições, comidas, animais e o respeito pela natureza.</p>
+  </header>
+
+  <main>
+    <section class="introducao">
+      <p>Bem-vindos ao nosso cantinho de aprendizado sobre a <strong>Cultura Indígena!</strong> 🌿<br>
+      Aqui vamos aprender brincando sobre as tradições, os alimentos, os animais e o respeito pela natureza — tudo isso fazendo parte da nossa história e das origens do Brasil! 🪶💚</p>
+    </section>
+
+    <section class="videos">
+      <h2 class="subsecao">🎬 Vídeos que você pode mostrar às crianças</h2>
+
+      <div class="video">
+        <h3>🎬 Amiga Árvore!</h3>
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/WdDFSDfUuYY" title="Amiga Árvore!" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p class="video-link"><a href="https://youtu.be/WdDFSDfUuYY" target="_blank" rel="noopener">Abrir no YouTube</a></p>
+      </div>
+
+      <div class="video">
+        <h3>🎥 Musica sobre o dia dos Povos Indígenas</h3>
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/bIfDLDVJQt0" title="Musica sobre o dia dos Povos Indígenas" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p class="video-link"><a href="https://youtu.be/bIfDLDVJQt0" target="_blank" rel="noopener">Abrir no YouTube</a></p>
+      </div>
+      
+      <div class="video">
+  <h3>🎬 Floresta Amazônica</h3>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/cF4Pxq2uY9w" title="Floresta Amazônica" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <p class="video-link"><a href="https://youtu.be/cF4Pxq2uY9w" target="_blank">Abrir no YouTube</a></p>
+</div>
+
+<div class="video">
+  <h3>🎥 Tradições Culturais e Rituais</h3>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/RW61qZlcG2U" title="Tradições Culturais e Rituais" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <p class="video-link"><a href="https://youtu.be/RW61qZlcG2U" target="_blank">Abrir no YouTube</a></p>
+</div>
+
+<div class="video">
+  <h3>🎥 Comidas Típicas!</h3>
+  <div class="video-container">
+    <iframe src="https://www.youtube.com/embed/1In_uOK8eOU" title="Comidas Típicas!" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <p class="video-link"><a href="https://youtu.be/1In_uOK8eOU" target="_blank">Abrir no YouTube</a></p>
+</div>
+
+
+    </section>
+
+<div class="botoes-centrais">
+  <a href="atividades.html" class="botao-grande">🧩 Atividades para Casa</a>
+  <a href="historia.html" class="botao-grande secundaria">📖 A História para Contar</a>
+</div>
+
+  </main>
+
+  <footer>
+    <p>Feito com carinho | Projeto Educativo FAAMA — Cultura Indígena</p>
+  </footer>
+
+  <script>
+    // Som ambiente: botão liga/desliga
+    const audio = document.getElementById('somFloresta');
+    const btn = document.getElementById('toggleSom');
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.volume = 0.25;
+        audio.play();
+        btn.textContent = '🔈 Parar som da floresta';
+        btn.setAttribute('aria-pressed','true');
+      } else {
+        audio.pause();
+        btn.textContent = '🔊 Ouvir sons da floresta';
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  </script>
+</body>
+</html>
